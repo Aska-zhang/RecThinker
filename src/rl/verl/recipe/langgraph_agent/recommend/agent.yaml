@@ -1,0 +1,2 @@
+- name: rec_agent
+  _target_: recipe.langgraph_agent.recommend.recommendation.RecommendationReactAgentLoop
